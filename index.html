@@ -17,8 +17,7 @@
             <nav class="nav">
                 <ul>
                     <li><a href="#home">Home</a></li>
-                    <li><a href="#latest">Latest</a></li>
-                    <li><a href="#categories">Categories</a></li>
+                    <li><a href="#about">About</a></li>
                     <li><a href="#contact">Contact</a></li>
                 </ul>
             </nav>
@@ -26,10 +25,37 @@
     </header>
 
     <!-- Hero Section -->
-    <section class="hero">
+    <section class="hero" id="home">
         <div class="container">
             <h2>Welcome to Daily Blogs</h2>
             <p>Discover compelling stories and valuable insights every day</p>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <h2 class="section-title">About Daily Blogs</h2>
+                    <p>Welcome to Daily Blogs, your source for daily inspiration, insights, and compelling stories. We believe in the power of sharing knowledge and experiences to help people grow, learn, and succeed.</p>
+                    <p>Our mission is to provide high-quality, thought-provoking content across various categories including technology, design, lifestyle, health, and more. Whether you're looking for career advice, creative inspiration, or wellness tips, you'll find valuable content here.</p>
+                    <div class="about-features">
+                        <div class="feature">
+                            <h3>📚 Quality Content</h3>
+                            <p>Carefully curated articles from industry experts and passionate writers.</p>
+                        </div>
+                        <div class="feature">
+                            <h3>🎯 Diverse Topics</h3>
+                            <p>Explore a wide range of subjects to match your interests and goals.</p>
+                        </div>
+                        <div class="feature">
+                            <h3>💡 Daily Updates</h3>
+                            <p>Fresh content every day to keep you informed and inspired.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
         </div>
     </section>
 
@@ -113,40 +139,50 @@
         </div>
     </section>
 
-    <!-- Categories Section -->
-    <section class="categories" id="categories">
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
         <div class="container">
-            <h2 class="section-title">Explore Categories</h2>
-            <div class="categories-grid">
-                <div class="category-card">
-                    <h3>Technology</h3>
-                    <p>18 articles</p>
-                </div>
-                <div class="category-card">
-                    <h3>Design</h3>
-                    <p>12 articles</p>
-                </div>
-                <div class="category-card">
-                    <h3>Lifestyle</h3>
-                    <p>15 articles</p>
-                </div>
-                <div class="category-card">
-                    <h3>Health</h3>
-                    <p>10 articles</p>
+            <h2 class="section-title">Get In Touch</h2>
+            <p class="contact-intro">Have questions or want to collaborate? We'd love to hear from you. Send us a message and we'll respond as soon as possible.</p>
+            <div class="contact-wrapper">
+                <form class="contact-form">
+                    <div class="form-group">
+                        <input type="text" placeholder="Your Name" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" placeholder="Your Email" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="text" placeholder="Subject" required>
+                    </div>
+                    <div class="form-group">
+                        <textarea placeholder="Your Message" rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="submit-btn">Send Message</button>
+                </form>
+                <div class="contact-info">
+                    <div class="info-item">
+                        <h4>Email</h4>
+                        <p><a href="mailto:hello@dailyblogs.com">hello@dailyblogs.com</a></p>
+                    </div>
+                    <div class="info-item">
+                        <h4>Phone</h4>
+                        <p><a href="tel:+1234567890">+1 (234) 567-890</a></p>
+                    </div>
+                    <div class="info-item">
+                        <h4>Location</h4>
+                        <p>San Francisco, CA, USA</p>
+                    </div>
+                    <div class="info-item">
+                        <h4>Follow Us</h4>
+                        <div class="social-links">
+                            <a href="#">Twitter</a>
+                            <a href="#">LinkedIn</a>
+                            <a href="#">Facebook</a>
+                        </div>
+                    </div>
                 </div>
             </div>
-        </div>
-    </section>
-
-    <!-- Newsletter Section -->
-    <section class="newsletter">
-        <div class="container">
-            <h2>Stay Updated</h2>
-            <p>Subscribe to our newsletter and never miss a new article</p>
-            <form class="newsletter-form">
-                <input type="email" placeholder="Enter your email" required>
-                <button type="submit">Subscribe</button>
-            </form>
         </div>
     </section>
 
@@ -161,9 +197,9 @@
                 <div class="footer-section">
                     <h4>Quick Links</h4>
                     <ul>
-                        <li><a href="#">Home</a></li>
-                        <li><a href="#">About</a></li>
-                        <li><a href="#">Privacy</a></li>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#contact">Contact</a></li>
                     </ul>
                 </div>
                 <div class="footer-section">
